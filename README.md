@@ -1,4 +1,4 @@
-﻿# LearnRust
+# LearnRust
 
 Exercises and notes from learning Rust with **The Rust Programming Language** ("The Rust Book"),
 official online edition: https://doc.rust-lang.org/book. Notes include comparisons with C++.
