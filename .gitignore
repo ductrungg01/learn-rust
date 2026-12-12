@@ -1,0 +1,10 @@
+# Rust build output
+target/
+
+# rustc output (ch01 hello_world)
+*.exe
+*.pdb
+
+# Editor
+.vscode/
+.idea/
