@@ -1,4 +1,4 @@
-# LearnRust
+﻿# LearnRust
 
 Exercises and notes from learning Rust with **The Rust Programming Language** ("The Rust Book"),
 official online edition: https://doc.rust-lang.org/book. Notes include comparisons with C++.
@@ -22,6 +22,7 @@ ch03_common_concepts/
 ch04_ownership/
     4_1_ownership/
     4_2_references/
+    4_3_slices/
 ```
 
 To run a lesson, `cd` into its project folder and run `cargo run`.
