@@ -19,6 +19,8 @@ ch03_common_concepts/
     3_2_datatypes/
     3_3_functions/
     3_5_control_flow/     (3.4 Comments has no project)
+ch04_ownership/
+    4_1_ownership/
 ```
 
 To run a lesson, `cd` into its project folder and run `cargo run`.

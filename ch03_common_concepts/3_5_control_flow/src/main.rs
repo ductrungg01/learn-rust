@@ -5,7 +5,7 @@ fn main() {
     demo_for();
 }
 
-fn demo_if(){
+fn demo_if() {
     let x = 5;
     if x < 5 {
         println!("x is less than 5");
@@ -16,7 +16,7 @@ fn demo_if(){
     }
 
     let condition = true;
-    let number = if condition { 5 } else { 6 }; // No ?:: operator in Rust, but this is a ternary-like expression
+    let number = if condition { 5 } else { 6 }; // No ?: operator in Rust, but this is a ternary-like expression
     println!("The value of number is: {}", number);
 }
 
@@ -31,16 +31,26 @@ fn demo_loop() {
 
     println!("The result is: {}", result);
 
-    'outer: loop {
-        println!("Entered the outer loop");
+    // Loop labels: `break` exits the innermost loop, `break 'label` exits the labeled one
+    let mut count = 0;
+    'counting_up: loop {
+        println!("count = {count}");
+        let mut remaining = 10;
 
         loop {
-            println!("Entered the inner loop");
-            break 'outer; // Breaks out of the outer loop
+            println!("remaining = {remaining}");
+            if remaining == 9 {
+                break; // exits only the inner loop
+            }
+            if count == 2 {
+                break 'counting_up; // exits the outer loop
+            }
+            remaining -= 1;
         }
 
-        // println!("This point will never be reached");
+        count += 1;
     }
+    println!("End count = {count}");
 }
 
 fn demo_while() {
