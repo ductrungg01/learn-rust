@@ -12,12 +12,6 @@ fn main() {
     string_literal();
 
     str_over_string();
-
-let a = [1, 2, 3];
-let b = a;
-let mut c = a;
-c[0] = 99;
-println!("{:?} {:?} {:?}", a, b, c);
 }
 
 fn string_slices() {
