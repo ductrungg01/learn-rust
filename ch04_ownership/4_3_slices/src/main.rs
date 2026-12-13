@@ -2,12 +2,12 @@ fn main() {
     string_slices();
 
     let mut s = String::from("hello world");
-    let word = first_word(&s);   // borrow s
+    let word = first_word(&s); // borrow s
     // s.clear();                   // ❌ E0502
     // println!("{word}");
 
-    println!("{word}");         // Last use of word -> end of borrow
-    s.clear();                  // ✅ OK, since nothing borrow s
+    println!("{word}"); // Last use of word -> end of borrow
+    s.clear(); // ✅ OK, since nothing borrow s
 
     string_literal();
 
